@@ -23,7 +23,7 @@
     "serve": "gatsby serve",
     "clean": "gatsby clean",
     "deploy": "pnpm dlx wrangler pages deploy",
-    "lint": "eslint \"src/**/*.js\" gatsby-*.js",
+    "lint": "NODE_ENV=test eslint \"src/**/*.js\" gatsby-*.js",
     "prepare": "husky",
     "lint-staged": "lint-staged"
   },
