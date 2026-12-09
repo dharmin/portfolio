@@ -1,0 +1,14 @@
+shamefullyHoist: true
+allowBuilds:
+  core-js: false
+  core-js-pure: false
+  es5-ext: false
+  gatsby: true
+  gatsby-cli: true
+  gatsby-telemetry: false
+  lmdb: true
+  msgpackr-extract: true
+  parcel: true
+  '@parcel/watcher': true
+  scrollreveal: false
+  sharp: true

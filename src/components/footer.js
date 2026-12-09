@@ -82,7 +82,7 @@ const Footer = () => (
       </ul>
     </StyledSocialLinks>
 
-    <StyledCredit tabindex="-1">
+    <StyledCredit tabIndex="-1">
       <a href="https://brittanychiang.com/">
         <div>Adapted from Brittany Chiang's Design</div>
       </a>

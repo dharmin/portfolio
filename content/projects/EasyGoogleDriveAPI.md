@@ -1,7 +1,7 @@
 ---
 date: '2017-08-15'
 title: 'Easy Google Drive API PHP'
-github: 'https://github.com/SpotIM/spotim-wordpress-plugin'
+github: 'https://github.com/dharmin/easy-google-drive-api-php'
 tech:
   - PHP
   - Google SDK
